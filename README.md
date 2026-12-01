@@ -1,34 +1,93 @@
-Python Weather API
+# Python Weather API
 
-Project Overview
+## Project Overview
 
-This project uses Python to retrieve current weather information through the Open-Meteo REST API.
+This project is a Python application that retrieves current weather information using the Open-Meteo public REST API.
 
-Technologies Used
+It makes an HTTP GET request, processes the JSON response, and displays the current temperature and wind speed.
 
-* Python
-* Requests Library
-* REST API
-* JSON
+## Technologies Used
 
-Features
+- Python
+- Requests library
+- REST API
+- JSON
+- Open-Meteo API
+- Git and GitHub
 
-* Retrieves current weather information.
-* Displays temperature in Fahrenheit.
-* Retrieves wind speed.
-* Accepts latitude and longitude.
-* Handles API request errors.
+## Features
 
-Installation
+- Retrieves current weather information from a public API.
+- Uses latitude and longitude to identify a location.
+- Displays temperature in Fahrenheit.
+- Displays current wind speed.
+- Handles API request errors and unexpected response data.
+- Uses a request timeout to avoid waiting indefinitely.
 
-Install the required library:
+## Project Structure
 
+```text
+python-weather-api/
+│
+├── weather.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/SRUTHIRamu/python-weather-api.git
+```
+
+2. Navigate into the project:
+
+```bash
+cd python-weather-api
+```
+
+3. Create a virtual environment:
+
+```bash
+python3 -m venv venv
+```
+
+4. Activate the virtual environment on macOS:
+
+```bash
+source venv/bin/activate
+```
+
+5. Install dependencies:
+
+```bash
 pip install -r requirements.txt
+```
 
-Run the Project
+## Run the Application
 
+```bash
 python weather.py
+```
 
-API Documentation
+## Sample Output
 
-https://open-meteo.com/en/docs
+```text
+Current Weather Information
+---------------------------
+Temperature: 67.4 °F
+Wind Speed: 12.7 km/h
+```
+
+*Note: Actual weather values change depending on the API response and current conditions.*
+
+## API Used
+
+Open-Meteo: https://open-meteo.com/
+
+## Author
+
+Sruthi Mattapelly
